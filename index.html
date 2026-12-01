@@ -1,0 +1,1160 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMIÈRE — Women's Fashion</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black: #171717;
+    --cream: #f8f6f2;
+    --pink: #d9aaa7;
+    --gray: #777;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff;
+    color: var(--black);
+}
+
+button, input { font: inherit; }
+button { cursor: pointer; }
+
+.announcement {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 11px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+header {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--black);
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover { color: #bd8582; }
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 21px;
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #b9807d;
+    color: white;
+    font-size: 10px;
+    width: 17px;
+    height: 17px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+}
+
+.menu-btn { display: none; }
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.42), rgba(0,0,0,0) 75%),
+    url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=2000&q=90')
+    center 35% / cover;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    color: white;
+}
+
+.hero-content { max-width: 520px; }
+
+.hero-label {
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 7vw, 95px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 390px;
+    color: #eee;
+    margin-bottom: 35px;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 17px 35px;
+    background: white;
+    color: #171717;
+    text-decoration: none;
+    border: 1px solid white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    background: transparent;
+    color: white;
+}
+
+/* GENERAL */
+
+.section {
+    padding: 100px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: #b9807d;
+    letter-spacing: 4px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    font-weight: 400;
+    margin-top: 12px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #888;
+    margin-top: 12px;
+}
+
+/* CATEGORIES */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.category {
+    height: 420px;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+.category img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .7s;
+}
+
+.category:hover img { transform: scale(1.07); }
+
+.category::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 40%, rgba(0,0,0,.5));
+}
+
+.category-text {
+    position: absolute;
+    bottom: 35px;
+    left: 30px;
+    z-index: 2;
+}
+
+.category-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.category-text a {
+    color: white;
+    font-size: 10px;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+}
+
+/* PRODUCTS */
+
+.product-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    border: 1px solid #ddd;
+    background: white;
+    padding: 10px 18px;
+    font-size: 11px;
+    transition: .3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: #171717;
+    color: white;
+    border-color: #171717;
+}
+
+.search-input {
+    padding: 11px 15px;
+    border: 1px solid #ddd;
+    outline: none;
+    width: 190px;
+    font-size: 12px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px 20px;
+}
+
+.product-card {
+    position: relative;
+    cursor: pointer;
+}
+
+.product-image {
+    height: 350px;
+    background: #f4f2ef;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: white;
+    padding: 7px 12px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.quick-add {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,.95);
+    border: none;
+    padding: 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    transform: translateY(100%);
+    transition: .3s;
+}
+
+.product-card:hover .quick-add {
+    transform: translateY(0);
+}
+
+.product-info { padding-top: 17px; }
+
+.product-info h3 {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.product-info p {
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 9px;
+}
+
+.product-info small {
+    color: #999;
+    font-size: 10px;
+}
+
+/* COLLECTION BANNER */
+
+.collection-banner {
+    min-height: 480px;
+    background:
+    linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85')
+    center 40% / cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.collection-content span {
+    letter-spacing: 5px;
+    font-size: 11px;
+}
+
+.collection-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 70px);
+    font-weight: 400;
+    margin: 20px 0 30px;
+}
+
+/* BENEFITS */
+
+.benefits {
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.benefit-icon { font-size: 28px; }
+
+.benefit h3 {
+    font-size: 12px;
+    margin: 15px 0 9px;
+}
+
+.benefit p {
+    color: #888;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+}
+
+.newsletter p {
+    color: #888;
+    font-size: 13px;
+    margin: 15px 0 30px;
+}
+
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    max-width: 450px;
+    margin: auto;
+}
+
+.newsletter input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 0 22px;
+    background: #171717;
+    color: white;
+    border: none;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #171717;
+    color: white;
+    padding: 70px 7% 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer-brand h2 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 4px;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.footer-brand p {
+    color: #aaa;
+    max-width: 270px;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.footer-column h4 {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.footer-column a {
+    display: block;
+    color: #aaa;
+    text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.footer-column a:hover { color: white; }
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 25px;
+    margin-top: 60px;
+    color: #888;
+    font-size: 11px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+/* CART DRAWER */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.4);
+    z-index: 200;
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+}
+
+.overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-panel {
+    position: fixed;
+    top: 0;
+    right: -450px;
+    width: min(400px, 100%);
+    height: 100%;
+    background: white;
+    z-index: 201;
+    padding: 30px;
+    transition: .4s;
+    overflow-y: auto;
+}
+
+.cart-panel.show { right: 0; }
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+}
+
+.close-cart {
+    background: none;
+    border: none;
+    font-size: 25px;
+}
+
+.cart-item {
+    display: flex;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item img {
+    width: 80px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.cart-item h4 { font-size: 12px; }
+
+.cart-item p {
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.remove-item {
+    background: none;
+    border: none;
+    color: #999;
+    margin-top: 12px;
+    font-size: 11px;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    font-weight: 700;
+}
+
+.checkout {
+    width: 100%;
+    padding: 17px;
+    background: #171717;
+    color: white;
+    border: none;
+    margin-top: 25px;
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+/* MOBILE */
+
+@media(max-width: 1000px) {
+    nav { gap: 15px; }
+    nav a { font-size: 10px; }
+    .products { grid-template-columns: repeat(3, 1fr); }
+    .product-image { height: 300px; }
+}
+
+@media(max-width: 760px) {
+    header { padding: 0 5%; height: 70px; }
+    .logo { font-size: 25px; }
+
+    nav {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        display: none;
+        flex-direction: column;
+        padding: 25px;
+        gap: 23px;
+        box-shadow: 0 10px 20px rgba(0,0,0,.06);
+    }
+
+    nav.open { display: flex; }
+    nav a { font-size: 13px; }
+    .menu-btn { display: block; }
+    .header-actions { gap: 15px; }
+
+    .hero {
+        min-height: 600px;
+        padding: 0 7%;
+        background-position: 58% center;
+    }
+
+    .hero h1 { font-size: 58px; }
+
+    .section { padding: 70px 5%; }
+    .section-heading h2 { font-size: 36px; }
+
+    .categories { grid-template-columns: 1fr; }
+    .category { height: 400px; }
+
+    .products { grid-template-columns: repeat(2, 1fr); gap: 25px 12px; }
+    .product-image { height: 260px; }
+    .quick-add { transform: translateY(0); padding: 12px 5px; }
+
+    .product-toolbar { align-items: flex-start; }
+    .benefits { grid-template-columns: repeat(2, 1fr); padding: 50px 5%; }
+
+    .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-brand { grid-column: span 2; }
+    .copyright { flex-direction: column; }
+}
+
+@media(max-width: 400px) {
+    .product-image { height: 220px; }
+    .product-info h3 { font-size: 11px; }
+    .search-input { width: 100%; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+    FREE SHIPPING ON ORDERS OVER 500,000 UZS ✦
+</div>
+
+<header>
+    <a href="#" class="logo">LUMIÈRE</a>
+
+    <nav id="nav">
+        <a href="#home">BOSH SAHIFA</a>
+        <a href="#categories">KATEGORIYALAR</a>
+        <a href="#products">KOLEKSIYA</a>
+        <a href="#about">BIZ HAQIMIZDA</a>
+        <a href="#contact">ALOQA</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Qidirish">⌕</button>
+        <button class="icon-btn" id="cartBtn" aria-label="Savatcha">
+            ♡ <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="hero-label">NEW SEASON · 2026 COLLECTION</div>
+        <h1>Elegance is an attitude.</h1>
+        <p>
+            Har bir ayolning o‘ziga xos go‘zalligi bor.
+            Bizning yangi kolleksiyamiz bilan uslubingizni
+            yanada betakror qiling.
+        </p>
+        <a href="#products" class="primary-btn">KOLEKSIYANI KO‘RISH →</a>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="section" id="categories">
+    <div class="section-heading">
+        <span>EXPLORE OUR WORLD</span>
+        <h2>Shop by category</h2>
+        <p>O‘zingizga mos uslubni tanlang</p>
+    </div>
+
+    <div class="categories">
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=800&q=85" alt="Ko‘ylaklar">
+            <div class="category-text">
+                <h3>Dresses</h3>
+                <a href="#products" onclick="setCategory('Ko‘ylak')">EXPLORE →</a>
+            </div>
+        </div>
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=85" alt="Kundalik kiyimlar">
+            <div class="category-text">
+                <h3>Everyday Wear</h3>
+                <a href="#products" onclick="setCategory('Kundalik')">EXPLORE →</a>
+            </div>
+        </div>
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=800&q=85" alt="Klassik kiyimlar">
+            <div class="category-text">
+                <h3>Classic Style</h3>
+                <a href="#products" onclick="setCategory('Klassik')">EXPLORE →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="section" id="products">
+    <div class="section-heading">
+        <span>CURATED FOR YOU</span>
+        <h2>Our Collection</h2>
+        <p>Eng so‘nggi va zamonaviy kolleksiyamiz</p>
+    </div>
+
+    <div class="product-toolbar">
+        <div class="filters">
+            <button class="filter-btn active" data-category="Barchasi">Barchasi</button>
+            <button class="filter-btn" data-category="Ko‘ylak">Ko‘ylaklar</button>
+            <button class="filter-btn" data-category="Kundalik">Kundalik</button>
+            <button class="filter-btn" data-category="Klassik">Klassik</button>
+        </div>
+
+        <input class="search-input" id="searchInput" type="search" placeholder="Mahsulot qidirish...">
+    </div>
+
+    <div class="products" id="productGrid"></div>
+</section>
+
+<!-- COLLECTION -->
+
+<section class="collection-banner">
+    <div class="collection-content">
+        <span>THE ART OF DRESSING</span>
+        <h2>Made to make you shine.</h2>
+        <a href="#products" class="primary-btn">DISCOVER MORE →</a>
+    </div>
+</section>
+
+<!-- BENEFITS -->
+
+<section class="benefits" id="about">
+    <div class="benefit">
+        <div class="benefit-icon">✧</div>
+        <h3>PREMIUM QUALITY</h3>
+        <p>Har bir detalda sifat va nafislik.</p>
+    </div>
+
+    <div class="benefit">
+        <div class="benefit-icon">♡</div>
+        <h3>UNIQUE STYLE</h3>
+        <p>Siz uchun tanlangan zamonaviy dizaynlar.</p>
+    </div>
+
+    <div class="benefit">
+        <div class="benefit-icon">♧</div>
+        <h3>FAST DELIVERY</h3>
+        <p>Buyurtmalaringizni tez yetkazib beramiz.</p>
+    </div>
+
+    <div class="benefit">
+        <div class="benefit-icon">◇</div>
+        <h3>CARE & SUPPORT</h3>
+        <p>Har doim sizga yordam berishga tayyormiz.</p>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+    <span style="letter-spacing:4px;color:#b9807d;font-size:10px;">JOIN OUR COMMUNITY</span>
+    <h2>Stay in style.</h2>
+    <p>Yangi kolleksiyalar va maxsus takliflardan xabardor bo‘ling.</p>
+
+    <form id="newsletterForm">
+        <input type="email" placeholder="Email manzilingiz" required>
+        <button type="submit">OBUNA BO‘LISH</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <h2>LUMIÈRE</h2>
+            <p>
+                Zamonaviy ayollar uchun nafislik,
+                sifat va betakror uslub.
+                Your style, your story.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h4>SHOP</h4>
+            <a href="#products">Yangi kolleksiya</a>
+            <a href="#products">Ko‘ylaklar</a>
+            <a href="#products">Kundalik kiyimlar</a>
+            <a href="#products">Klassik kiyimlar</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>INFORMATION</h4>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#contact">Yetkazib berish</a>
+            <a href="#contact">Qaytarish siyosati</a>
+            <a href="#contact">Maxfiylik</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>CONTACT</h4>
+            <a href="tel:+998901234567">+998 90 123 45 67</a>
+            <a href="mailto:hello@lumiere.uz">hello@lumiere.uz</a>
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <span>© 2026 LUMIÈRE. All rights reserved.</span>
+        <span>Designed with elegance ♡</span>
+    </div>
+</footer>
+
+<!-- CART -->
+
+<div class="overlay" id="overlay"></div>
+
+<div class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+        <h2>Your Shopping Bag</h2>
+        <button class="close-cart" id="closeCart">×</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-total">
+        <span>Jami:</span>
+        <span id="cartTotal">0 UZS</span>
+    </div>
+
+    <button class="checkout" id="checkoutBtn">BUYURTMA BERISH →</button>
+</div>
+
+<script>
+
+// PRODUCTS DATA
+
+const products = [
+    {
+        id: 1,
+        name: "Elegant Satin Dress",
+        price: 450000,
+        category: "Ko‘ylak",
+        tag: "BESTSELLER",
+        image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+        id: 2,
+        name: "Classic Beige Outfit",
+        price: 520000,
+        category: "Klassik",
+        tag: "NEW",
+        image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+        id: 3,
+        name: "Minimal White Dress",
+        price: 390000,
+        category: "Ko‘ylak",
+        tag: "NEW",
+        image: "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+        id: 4,
+        name: "Modern Casual Look",
+        price: 350000,
+        category: "Kundalik",
+        tag: "",
+        image: "https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+        id: 5,
+        name: "Luxury Black Dress",
+        price: 580000,
+        category: "Ko‘ylak",
+        tag: "POPULAR",
+        image: "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+        id: 6,
+        name: "Soft Everyday Style",
+        price: 320000,
+        category: "Kundalik",
+        tag: "",
+        image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+        id: 7,
+        name: "Premium Classic Set",
+        price: 650000,
+        category: "Klassik",
+        tag: "PREMIUM",
+        image: "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+        id: 8,
+        name: "Chic Summer Dress",
+        price: 420000,
+        category: "Ko‘ylak",
+        tag: "",
+        image: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=700&q=85"
+    }
+];
+
+let cart = [];
+let activeCategory = "Barchasi";
+
+const grid = document.getElementById("productGrid");
+
+function formatPrice(price) {
+    return price.toLocaleString("uz-UZ") + " UZS";
+}
+
+// DISPLAY PRODUCTS
+
+function renderProducts() {
+    const search = document.getElementById("searchInput").value.toLowerCase();
+
+    const filtered = products.filter(product => {
+        const categoryMatch =
+            activeCategory === "Barchasi" ||
+            product.category === activeCategory;
+
+        const searchMatch =
+            product.name.toLowerCase().includes(search);
+
+        return categoryMatch && searchMatch;
+    });
+
+    grid.innerHTML = filtered.length
+        ? filtered.map(product => `
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="${product.image}" alt="${product.name}" loading="lazy">
+                    ${product.tag ? `<span class="product-tag">${product.tag}</span>` : ""}
+                    <button class="quick-add" onclick="addToCart(${product.id})">
+                        + ADD TO BAG
+                    </button>
+                </div>
+                <div class="product-info">
+                    <small>${product.category.toUpperCase()}</small>
+                    <h3>${product.name}</h3>
+                    <p>${formatPrice(product.price)}</p>
+                </div>
+            </div>
+        `).join("")
+        : "<p>Mahsulot topilmadi.</p>";
+}
+
+// FILTER
+
+document.querySelectorAll(".filter-btn").forEach(button => {
+    button.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(btn =>
+            btn.classList.remove("active")
+        );
+
+        button.classList.add("active");
+        activeCategory = button.dataset.category;
+        renderProducts();
+    });
+});
+
+function setCategory(category) {
+    activeCategory = category;
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.category === category);
+    });
+
+    renderProducts();
+}
+
+document.getElementById("searchInput")
+    .addEventListener("input", renderProducts);
+
+document.getElementById("searchBtn").addEventListener("click", () => {
+    document.getElementById("products").scrollIntoView();
+    document.getElementById("searchInput").focus();
+});
+
+// CART
+
+function addToCart(id) {
+    const product = products.find(p => p.id === id);
+    const existing = cart.find(p => p.id === id);
+
+    if (existing) {
+        existing.quantity++;
+    } else {
+        cart.push({...product, quantity: 1});
+    }
+
+    renderCart();
+    openCart();
+}
+
+function removeFromCart(id) {
+    cart = cart.filter(p => p.id !== id);
+    renderCart();
+}
+
+function renderCart() {
+    const count = cart.reduce((sum, p) => sum + p.quantity, 0);
+    const total = cart.reduce((sum, p) => sum + p.price * p.quantity, 0);
+
+    document.getElementById("cartCount").textContent = count;
+    document.getElementById("cartTotal").textContent = formatPrice(total);
+
+    document.getElementById("cartItems").innerHTML = cart.length
+        ? cart.map(p => `
+            <div class="cart-item">
+                <img src="${p.image}" alt="${p.name}">
+                <div>
+                    <h4>${p.name}</h4>
+                    <p>${formatPrice(p.price)} × ${p.quantity}</p>
+                    <button class="remove-item" onclick="removeFromCart(${p.id})">
+                        REMOVE
+                    </button>
+                </div>
+            </div>
+        `).join("")
+        : "<p style='padding:30px 0;color:#888;font-size:13px'>Savatchangiz hozircha bo‘sh.</p>";
+}
+
+const panel = document.getElementById("cartPanel");
+const overlay = document.getElementById("overlay");
+
+function openCart() {
+    panel.classList.add("show");
+    overlay.classList.add("show");
+}
+
+function closeCart() {
+    panel.classList.remove("show");
+    overlay.classList.remove("show");
+}
+
+document.getElementById("cartBtn").addEventListener("click", openCart);
+document.getElementById("closeCart").addEventListener("click", closeCart);
+overlay.addEventListener("click", closeCart);
+
+// MOBILE MENU
+
+document.getElementById("menuBtn").addEventListener("click", () => {
+    document.getElementById("nav").classList.toggle("open");
+});
+
+document.querySelectorAll("#nav a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("nav").classList.remove("open");
+    });
+});
+
+// CHECKOUT
+
+document.getElementById("checkoutBtn").addEventListener("click", () => {
+    if (!cart.length) {
+        alert("Savatchangiz bo‘sh!");
+        return;
+    }
+
+    const order = cart.map(p =>
+        `${p.name} x ${p.quantity} — ${formatPrice(p.price * p.quantity)}`
+    ).join("\n");
+
+    const total = cart.reduce((sum, p) =>
+        sum + p.price * p.quantity, 0
+    );
+
+    alert(
+        "BUYURTMANGIZ:\n\n" +
+        order +
+        "\n\nJAMI: " + formatPrice(total) +
+        "\n\nBuyurtmani rasmiylashtirish uchun do‘kon bilan bog‘laning."
+    );
+});
+
+// NEWSLETTER
+
+document.getElementById("newsletterForm").addEventListener("submit", e => {
+    e.preventDefault();
+    alert("Rahmat! Obunangiz qabul qilindi.");
+    e.target.reset();
+});
+
+// INITIALIZE
+
+renderProducts();
+renderCart();
+
+</script>
+
+</body>
+</html>
